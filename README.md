@@ -77,7 +77,7 @@ Return Response: A structured JSON object containing the question, query type, f
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/KrishnaPayyavula/fdj-rag-sql-assistant.git
+git clone https://github.com/KrishnaPayyavula/fdj-rag-sql-assistant.git](https://github.com/singhaankitkumar8/Hybrid-RAG-And-Analytics-Service.git
 cd fdj-rag-sql-assistant
 ```
 
